@@ -1,4 +1,9 @@
 <Solution>
-  <Folder Name="/src/" />
+  <Folder Name="/src/">
+    <Project Path="D:/Vikas/job/CRN/Inventory/src/API/Inventory.API.csproj" />
+    <Project Path="D:/Vikas/job/CRN/Inventory/src/Application/Inventory.Application.csproj" />
+    <Project Path="D:/Vikas/job/CRN/Inventory/src/Domain/Inventory.Domain.csproj" />
+    <Project Path="src/Inventory.Infrastructure/Inventory.Infrastructure.csproj" Id="0ddd42f1-4e73-4d1e-96f9-688d4331b9b5" />
+  </Folder>
   <Folder Name="/tests/" />
 </Solution>
