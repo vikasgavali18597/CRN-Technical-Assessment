@@ -3,3 +3,13 @@
 ################################################################################
 
 /.vs
+/Inventory/.vs/Inventory.slnx/DesignTimeBuild
+/Inventory/.vs/Inventory.slnx/FileContentIndex
+/Inventory/.vs/Inventory.slnx/v18/.suo
+/Inventory/.vs/Inventory.slnx/v18/DocumentLayout.backup.json
+/Inventory/.vs/Inventory.slnx/v18/DocumentLayout.json
+/Inventory/src/Inventory.Infrastructure/obj
+/Inventory/src/Infrastructure/obj
+/Inventory/src/Domain/obj
+/Inventory/src/Application/obj
+/Inventory/src/API/obj
